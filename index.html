@@ -5,14 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aiman Bazli Bin Roslan | Interactive Resume</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <!-- Chosen Palette: "Calm Neutral" -->
-    <!-- Application Structure Plan: The SPA uses a responsive layout with a fixed sidebar for desktop and a top navigation for mobile, allowing users to smoothly scroll to different content sections. This structure provides a clean, professional, and intuitive user experience, ideal for recruiters who need to quickly access key information. The main sections (Profile, Skills, Experience, Projects, Education) are logically organized to tell a compelling career story, starting broad and then diving into specific details and evidence of capabilities. -->
-    <!-- Visualization & Content Choices: Report Info: Skills categories (Technical, Professional Expertise, etc.) -> Goal: Compare and Inform -> Viz/Method: Interactive Radar Chart (Chart.js/Canvas) -> Interaction: Hover tooltips for clarity -> Justification: More engaging and visually informative than a static list, demonstrating a modern approach to self-presentation. Report Info: Career History -> Goal: Organize Chronologically -> Viz/Method: Vertical Timeline (HTML/CSS) -> Interaction: Hover effects -> Justification: Intuitive and visually clean way to display professional progression. -->
-    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
     <style>
         body {
             font-family: 'Inter', sans-serif;
@@ -36,18 +31,19 @@
         <header class="bg-white md:w-64 md:min-h-screen md:flex md:flex-col md:fixed shadow-lg">
             <div class="p-6 text-center border-b">
                 <h1 class="text-2xl font-bold text-green-700">Aiman Bazli</h1>
-                <p class="text-sm text-zinc-500 mt-1">Full-Stack Developer</p>
+                <p class="text-sm text-zinc-500 mt-1">Backend Developer | Full-Stack Projects</p>
             </div>
-            <nav class="flex-grow p-4 space-y-2 hidden md:block" id="desktop-nav">
-                <a href="#profile" class="nav-link block w-full text-left px-4 py-2 rounded-md font-medium text-zinc-600 transition-colors duration-200">Profile</a>
-                <a href="#skills" class="nav-link block w-full text-left px-4 py-2 rounded-md font-medium text-zinc-600 transition-colors duration-200">Skills</a>
-                <a href="#experience" class="nav-link block w-full text-left px-4 py-2 rounded-md font-medium text-zinc-600 transition-colors duration-200">Experience</a>
-                <a href="#projects" class="nav-link block w-full text-left px-4 py-2 rounded-md font-medium text-zinc-600 transition-colors duration-200">Projects</a>
-                <a href="#education" class="nav-link block w-full text-left px-4 py-2 rounded-md font-medium text-zinc-600 transition-colors duration-200">Education</a>
-                <a href="#contact" class="nav-link block w-full text-left px-4 py-2 rounded-md font-medium text-zinc-600 transition-colors duration-200">Contact</a>
+            <nav class="p-4 flex flex-wrap justify-center gap-1 md:flex-col md:flex-grow md:justify-start md:gap-2" id="desktop-nav">
+                <a href="#profile" class="nav-link block md:w-full text-left px-4 py-2 rounded-md font-medium text-zinc-600 transition-colors duration-200">Profile</a>
+                <a href="#skills" class="nav-link block md:w-full text-left px-4 py-2 rounded-md font-medium text-zinc-600 transition-colors duration-200">Skills</a>
+                <a href="#experience" class="nav-link block md:w-full text-left px-4 py-2 rounded-md font-medium text-zinc-600 transition-colors duration-200">Experience</a>
+                <a href="#projects" class="nav-link block md:w-full text-left px-4 py-2 rounded-md font-medium text-zinc-600 transition-colors duration-200">Projects</a>
+                <a href="#education" class="nav-link block md:w-full text-left px-4 py-2 rounded-md font-medium text-zinc-600 transition-colors duration-200">Education</a>
+                <a href="#contact" class="nav-link block md:w-full text-left px-4 py-2 rounded-md font-medium text-zinc-600 transition-colors duration-200">Contact</a>
             </nav>
-            <div class="p-4 border-t hidden md:block">
-                 <a href="AIMAN-BAZLI-BIN-ROSLAN-FlowCV-Resume-20250622.pdf" download class="block w-full text-center bg-green-600 text-white font-bold py-2 px-4 rounded-md hover:bg-green-700 transition-colors duration-200">Download CV</a>
+            <div class="p-4 border-t">
+                 <a href="AIMAN-BAZLI-BIN-ROSLAN-FlowCV-Resume-20250622.pdf" download class="block w-full text-center bg-green-600 text-white font-bold py-2 px-4 rounded-md hover:bg-green-700 transition-colors duration-200">Download 2025 CV</a>
+                 <p class="mt-2 text-xs text-zinc-500 text-center">Older PDF; current experience is listed on this website.</p>
             </div>
         </header>
 
@@ -59,19 +55,19 @@
                 <h2 class="text-3xl font-bold border-b-4 border-green-500 pb-2 mb-6">Profile</h2>
                 <div class="bg-white p-8 rounded-xl shadow-md">
                     <p class="text-lg leading-relaxed text-zinc-700">
-                        A results-oriented Netcentric Computing graduate who developed a full-stack "Student's Vehicle NFC Sticker Recognition System" using Laravel and JavaScript. My practical experience is further strengthened by a recent internship where I contributed to software testing, technical support, and documentation. I offer a proven blend of development and user-focused problem-solving skills to help deliver high-quality software.
+                        Backend developer and Netcentric Computing graduate with experience developing API services for the myPTPTN v2 platform, integrating services, and supporting production systems. I also build independent software projects in Laravel and Python, with an interest in local-first AI context infrastructure, automation, and reliable software architecture.
                     </p>
                 </div>
             </section>
 
             <!-- == Skills Section == -->
             <section id="skills" class="mb-16 scroll-mt-24">
-                <h2 class="text-3xl font-bold border-b-4 border-green-500 pb-2 mb-6">Skills Snapshot</h2>
-                 <div class="bg-white p-6 md:p-8 rounded-xl shadow-md">
-                    <p class="mb-8 text-center text-zinc-600">This chart provides a visual overview of my core competencies, highlighting a balanced skill set across backend development, frontend technologies, and professional practices essential for delivering robust software solutions.</p>
-                    <div class="chart-container relative h-80 md:h-96 w-full max-w-2xl mx-auto">
-                        <canvas id="skillsChart"></canvas>
-                    </div>
+                <h2 class="text-3xl font-bold border-b-4 border-green-500 pb-2 mb-6">Technical Skills</h2>
+                <div class="bg-white p-6 md:p-8 rounded-xl shadow-md grid sm:grid-cols-2 gap-6">
+                    <div><h3 class="font-semibold text-zinc-900">Backend &amp; APIs</h3><p class="mt-2 text-zinc-600">Java, PHP, Laravel, REST APIs, service integration</p></div>
+                    <div><h3 class="font-semibold text-zinc-900">Frontend &amp; Data</h3><p class="mt-2 text-zinc-600">JavaScript, HTML, CSS, SQL, MariaDB, SQLite</p></div>
+                    <div><h3 class="font-semibold text-zinc-900">Development &amp; Operations</h3><p class="mt-2 text-zinc-600">Git, Maven, Docker, Kubernetes, production troubleshooting</p></div>
+                    <div><h3 class="font-semibold text-zinc-900">Automation &amp; Quality</h3><p class="mt-2 text-zinc-600">Python, PowerShell, AI-assisted workflows, software testing, technical documentation</p></div>
                 </div>
             </section>
 
@@ -79,8 +75,20 @@
             <section id="experience" class="mb-16 scroll-mt-24">
                 <h2 class="text-3xl font-bold border-b-4 border-green-500 pb-2 mb-6">Professional Experience</h2>
                 <div class="bg-white p-8 rounded-xl shadow-md">
-                    <p class="mb-8 text-zinc-600">My professional journey began with hands-on experience in customer-facing roles, which developed my communication skills. This was followed by a comprehensive IT internship where I immersed myself in the software development lifecycle, from user support to quality assurance, providing me with a holistic understanding of the industry.</p>
                     <div class="relative border-l-4 border-green-200">
+                        <!-- PTPTN -->
+                        <div class="mb-8 ml-8">
+                            <div class="absolute -left-4 mt-1.5 h-7 w-7 bg-green-500 rounded-full border-4 border-white"></div>
+                            <time class="mb-1 text-sm font-normal leading-none text-zinc-500">Current contract</time>
+                            <h3 class="text-xl font-semibold text-zinc-900">Backend Developer</h3>
+                            <p class="text-md font-medium text-zinc-700 mb-2">PTPTN | myPTPTN v2 | Kuala Lumpur, Malaysia</p>
+                            <ul class="list-disc list-inside space-y-1 text-zinc-600">
+                                <li>Developed and maintained backend services for myPTPTN v2, supporting authentication, dashboards, messaging, branch services, and loan registration.</li>
+                                <li>Contributed to transaction-related services, including FPX payment gateway integration, receipts, QR functionality, and income-status updates.</li>
+                                <li>Investigated backend issues, supported production deployments, and troubleshot service integrations in a Kubernetes-based environment.</li>
+                                <li>Collaborated on API development, system testing, debugging, and production support.</li>
+                            </ul>
+                        </div>
                         <!-- Internship -->
                         <div class="mb-8 ml-8">
                             <div class="absolute -left-4 mt-1.5 h-7 w-7 bg-green-500 rounded-full border-4 border-white"></div>
@@ -111,24 +119,49 @@
 
             <!-- == Projects Section == -->
             <section id="projects" class="mb-16 scroll-mt-24">
-                <h2 class="text-3xl font-bold border-b-4 border-green-500 pb-2 mb-6">Featured Project</h2>
-                 <div class="bg-white p-8 rounded-xl shadow-md">
-                    <p class="mb-8 text-zinc-600">This section highlights my capstone project, a comprehensive full-stack application that demonstrates my ability to take a complex problem from concept to a functional prototype, integrating both backend logic and hardware-based frontend technology.</p>
-                    <div class="bg-stone-50 p-6 rounded-lg border border-stone-200">
-                        <h3 class="text-2xl font-bold text-green-700">Student's Vehicle NFC Sticker Recognition System</h3>
-                        <p class="mt-2 text-zinc-600">Led the development of a full-stack web application to enhance campus security by enabling auxiliary police to scan NFC stickers for vehicle identification and violation management. Engineered the system using the Laravel PHP framework for the backend and implemented the Web NFC API with JavaScript for the frontend scanning interface. This project delivered a functional prototype that demonstrated proficiency in full-stack development and integrating hardware-based APIs into a web environment.</p>
-                        <div class="mt-4 flex flex-wrap gap-2">
-                            <span class="bg-green-100 text-green-800 text-sm font-medium px-3 py-1 rounded-full">Laravel</span>
-                            <span class="bg-green-100 text-green-800 text-sm font-medium px-3 py-1 rounded-full">PHP</span>
-                            <span class="bg-green-100 text-green-800 text-sm font-medium px-3 py-1 rounded-full">JavaScript</span>
-                            <span class="bg-green-100 text-green-800 text-sm font-medium px-3 py-1 rounded-full">SQL</span>
-                            <span class="bg-green-100 text-green-800 text-sm font-medium px-3 py-1 rounded-full">Web NFC API</span>
-                        </div>
-                        <a href="https://github.com/Bazli211" target="_blank" class="inline-block mt-4 text-green-600 font-semibold hover:text-green-800 transition-colors">View on GitHub &rarr;</a>
+                <h2 class="text-3xl font-bold border-b-4 border-green-500 pb-2 mb-6">Selected Projects</h2>
+                <div class="bg-white p-6 md:p-8 rounded-xl shadow-md space-y-5">
+                    <div>
+                        <h3 class="text-2xl font-bold text-green-700">Lancer Workspace</h3>
+                        <p class="text-sm text-zinc-500 mt-1">Umbrella ecosystem · Private · In development</p>
+                        <p class="mt-2 text-zinc-600">Designing a modular workspace ecosystem for project management, organizational workflows, collaboration, and integrated software components.</p>
+                        <div class="mt-4 flex flex-wrap gap-2"><span class="bg-green-100 text-green-800 text-sm font-medium px-3 py-1 rounded-full">Software architecture</span><span class="bg-green-100 text-green-800 text-sm font-medium px-3 py-1 rounded-full">API integration</span><span class="bg-green-100 text-green-800 text-sm font-medium px-3 py-1 rounded-full">Docker</span></div>
+                    </div>
+                    <div class="border-l-2 border-green-200 pl-4 md:pl-6 space-y-4">
+                    <article class="bg-stone-50 p-6 rounded-lg border border-stone-200">
+                        <p class="text-sm text-zinc-500 mb-1">Standalone tool · Private · In development</p>
+                        <h3 class="text-xl font-bold text-green-700">AI Context Memory</h3>
+                        <p class="mt-2 text-zinc-600">Developing a local-first, provider-independent context and memory system for AI-assisted development. The CLI foundation supports persistent project knowledge and task-focused context retrieval; a standalone desktop experience with task continuity, verification, and controlled AI workflows is in development.</p>
+                        <div class="mt-4 flex flex-wrap gap-2"><span class="bg-green-100 text-green-800 text-sm font-medium px-3 py-1 rounded-full">Python</span><span class="bg-green-100 text-green-800 text-sm font-medium px-3 py-1 rounded-full">PowerShell</span><span class="bg-green-100 text-green-800 text-sm font-medium px-3 py-1 rounded-full">AI context management</span><span class="bg-green-100 text-green-800 text-sm font-medium px-3 py-1 rounded-full">MCP</span></div>
+                        
+                    </article>
+                    <article class="bg-stone-50 p-6 rounded-lg border border-stone-200">
+                        <p class="text-sm text-zinc-500 mb-1">Related component · Private</p>
+                        <h3 class="text-xl font-bold text-green-700">Bug Context Hub</h3>
+                        <p class="mt-2 text-zinc-600">Developed a dedicated tool for organizing bug evidence, generating structured AI context, and tracking troubleshooting and verification workflows.</p>
+                        <div class="mt-4 flex flex-wrap gap-2"><span class="bg-green-100 text-green-800 text-sm font-medium px-3 py-1 rounded-full">Python</span><span class="bg-green-100 text-green-800 text-sm font-medium px-3 py-1 rounded-full">PowerShell</span><span class="bg-green-100 text-green-800 text-sm font-medium px-3 py-1 rounded-full">Evidence management</span></div>
+                        
+                    </article>
+                    <article class="bg-stone-50 p-6 rounded-lg border border-stone-200">
+                        <p class="text-sm text-zinc-500 mb-1">Related application · Private · Early development</p>
+                        <h3 class="text-xl font-bold text-green-700">FireLancer</h3>
+                        <p class="mt-2 text-zinc-600">Building a Laravel-based project collaboration platform with client and freelancer workspaces, team management, messaging, and project review. Intended to become an application managed within Lancer Workspace.</p>
+                        <div class="mt-4 flex flex-wrap gap-2"><span class="bg-green-100 text-green-800 text-sm font-medium px-3 py-1 rounded-full">Laravel</span><span class="bg-green-100 text-green-800 text-sm font-medium px-3 py-1 rounded-full">PHP</span><span class="bg-green-100 text-green-800 text-sm font-medium px-3 py-1 rounded-full">JavaScript</span><span class="bg-green-100 text-green-800 text-sm font-medium px-3 py-1 rounded-full">SQL</span></div>
+                        
+                    </article>
+                    </div>
+                    <div class="pt-5 border-t border-zinc-200">
+                    <article class="bg-stone-50 p-6 rounded-lg border border-stone-200">
+                        <p class="text-sm text-zinc-500 mb-1">Academic capstone · Public repository</p>
+                        <h3 class="text-xl font-bold text-green-700">MyNFC Scan / CampusGuard</h3>
+                        <p class="mt-2 text-zinc-600">Developed a full-stack NFC vehicle verification application enabling campus auxiliary police to scan student vehicle stickers, manage sticker approvals, and issue or monitor vehicle-related fines.</p>
+                        <div class="mt-4 flex flex-wrap gap-2"><span class="bg-green-100 text-green-800 text-sm font-medium px-3 py-1 rounded-full">Laravel</span><span class="bg-green-100 text-green-800 text-sm font-medium px-3 py-1 rounded-full">PHP</span><span class="bg-green-100 text-green-800 text-sm font-medium px-3 py-1 rounded-full">JavaScript</span><span class="bg-green-100 text-green-800 text-sm font-medium px-3 py-1 rounded-full">SQL</span><span class="bg-green-100 text-green-800 text-sm font-medium px-3 py-1 rounded-full">Web NFC API</span></div>
+                        <a href="https://github.com/Bazli211/MyNFC-Scan" target="_blank" rel="noopener noreferrer" class="inline-block mt-4 text-green-600 font-semibold hover:text-green-800">View on GitHub &rarr;</a>
+                    </article>
                     </div>
                 </div>
             </section>
-            
+
             <!-- == Education Section == -->
             <section id="education" class="mb-16 scroll-mt-24">
                 <h2 class="text-3xl font-bold border-b-4 border-green-500 pb-2 mb-6">Education</h2>
@@ -174,64 +207,6 @@
 
     <script>
         document.addEventListener('DOMContentLoaded', function () {
-            // ==== SKILLS CHART ====
-            const ctx = document.getElementById('skillsChart').getContext('2d');
-            const skillsChart = new Chart(ctx, {
-                type: 'radar',
-                data: {
-                    labels: [
-                        'Backend (Laravel, PHP)', 
-                        'Frontend (JS, HTML, CSS)', 
-                        'Databases (SQL)', 
-                        'Software Testing', 
-                        'Technical Support', 
-                        'Documentation (SRS)'
-                    ],
-                    datasets: [{
-                        label: 'Skill Proficiency',
-                        data: [8, 7, 7, 9, 8, 9],
-                        backgroundColor: 'rgba(22, 163, 74, 0.2)',
-                        borderColor: 'rgba(22, 163, 74, 1)',
-                        pointBackgroundColor: 'rgba(22, 163, 74, 1)',
-                        pointBorderColor: '#fff',
-                        pointHoverBackgroundColor: '#fff',
-                        pointHoverBorderColor: 'rgba(22, 163, 74, 1)'
-                    }]
-                },
-                options: {
-                    responsive: true,
-                    maintainAspectRatio: false,
-                    scales: {
-                        r: {
-                            angleLines: {
-                                color: 'rgba(0, 0, 0, 0.1)'
-                            },
-                            grid: {
-                                color: 'rgba(0, 0, 0, 0.1)'
-                            },
-                            pointLabels: {
-                                font: {
-                                    size: 12,
-                                    weight: '500'
-                                },
-                                color: '#3f3f46'
-                            },
-                            ticks: {
-                                backdropColor: 'transparent',
-                                stepSize: 2,
-                                max: 10,
-                                min: 0
-                            }
-                        }
-                    },
-                    plugins: {
-                        legend: {
-                            display: false
-                        }
-                    }
-                }
-            });
-
             // ==== ACTIVE NAV LINK HIGHLIGHTING ON SCROLL ====
             const sections = document.querySelectorAll('section');
             const navLinks = document.querySelectorAll('#desktop-nav a');
